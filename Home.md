@@ -1,0 +1,1 @@
+Welcome to the GameGuru MAX Repository Wiki section, you will find more information with respect to licensing in these pages.
